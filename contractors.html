@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Pre-Drywall Network &amp; Low-Voltage Partner for Builders &mdash; Ariel Churi</title>
+  <meta name="description"
+    content="B2B pre-drywall low-voltage blueprints, rough-in coordination alongside licensed NJ electricians, zero-cloud residential infrastructure, and documented rack overflow for Northern NJ and NYC metro builders, architects, and AV integrators." />
+  <meta name="author" content="Ariel Churi" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="stylesheet" href="css/normalize.css" />
+  <link rel="stylesheet" href="css/skeleton.css" />
+  <link rel="stylesheet" href="fonts/inter.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+
+  <style>
+    :root {
+      --container-max: 1080px;
+      --ink-soft: #4e565e;
+      --surface: #ffffff;
+      --frame-bg: #eeeef4;
+      --rule: #dcdce6;
+    }
+
+    body {
+      margin-top: 0;
+      background-color: var(--white);
+      color: var(--black);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 clamp(1.5rem, 5vw, 3.5rem);
+    }
+
+    /* Minimal Top Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: rgba(245, 245, 245, 0.92);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .topbar-inner {
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 1.05rem clamp(1.5rem, 5vw, 3.5rem);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .topbar-brand {
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--black);
+    }
+
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      font-size: 0.85rem;
+    }
+
+    .topbar-loc {
+      color: var(--gray3);
+      font-weight: 400;
+    }
+
+    .topbar-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .topbar-link:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    /* Left-Aligned Architectural B2B Hero */
+    .hero {
+      padding: clamp(4.5rem, 9vw, 8rem) 0 clamp(3.5rem, 7vw, 5.5rem);
+    }
+
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 1.25rem 0;
+    }
+
+    .hero-title {
+      font-size: clamp(2.25rem, 4.9vw, 4.1rem);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.03em;
+      color: var(--black);
+      margin: 0 0 1.4rem 0;
+      max-width: 21ch;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.04rem, 1.6vw, 1.24rem);
+      font-weight: 400;
+      line-height: 1.6;
+      color: var(--ink-soft);
+      max-width: 62ch;
+      margin: 0 0 2.25rem 0;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .hero-email-plain {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86rem;
+      color: var(--gray3);
+      text-decoration: none;
+    }
+
+    .hero-email-plain:hover {
+      color: var(--accent);
+    }
+
+    /* Pure-CSS Wipe CTA Button */
+    .cta-btn {
+      position: relative;
+      display: inline-block;
+      overflow: hidden;
+      border: 1px solid var(--accent);
+      background-color: var(--surface);
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      padding: 0.9rem 2.1rem;
+      transition: color 0.25s ease;
+    }
+
+    .cta-btn::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      width: 0;
+      background-color: var(--accent);
+      transition: width 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+      z-index: 0;
+    }
+
+    .cta-btn:hover::before {
+      width: 100%;
+    }
+
+    .cta-btn:hover {
+      color: var(--white);
+    }
+
+    .cta-btn span {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* B2B Spec Summary Strip */
+    .spec-strip {
+      margin-top: clamp(3rem, 6vw, 4.5rem);
+      padding-top: 2rem;
+      border-top: 1px solid var(--rule);
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(1.5rem, 3.5vw, 2.75rem);
+    }
+
+    .spec-label {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gray3);
+      margin: 0 0 0.45rem 0;
+    }
+
+    .spec-value {
+      font-size: 0.95rem;
+      line-height: 1.55;
+      color: var(--black);
+      font-weight: 500;
+      margin: 0;
+    }
+
+    /* Section Shell */
+    .band {
+      padding: clamp(4.5rem, 8.5vw, 7.5rem) 0;
+      border-top: 1px solid var(--rule);
+    }
+
+    .section-kicker {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gray3);
+      margin: 0 0 0.85rem 0;
+    }
+
+    .section-title {
+      font-size: clamp(1.85rem, 3.2vw, 2.65rem);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      color: var(--black);
+      margin: 0 0 1rem 0;
+      max-width: 26ch;
+    }
+
+    .section-lead {
+      font-size: clamp(1rem, 1.4vw, 1.14rem);
+      line-height: 1.65;
+      color: var(--ink-soft);
+      max-width: 60ch;
+      margin: 0;
+    }
+
+    /* Construction Phase Workflow Grid */
+    .phases-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(1.75rem, 4vw, 3rem);
+      margin-top: clamp(2.5rem, 5vw, 3.5rem);
+    }
+
+    .phase-num {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+
+    .phase-title {
+      font-size: 1.16rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--black);
+      margin: 0 0 0.55rem 0;
+    }
+
+    .phase-copy {
+      font-size: 0.95rem;
+      line-height: 1.65;
+      color: var(--ink-soft);
+      margin: 0;
+    }
+
+    /* Value-Prop Split with Blueprint Image */
+    .blueprint-split {
+      margin-top: clamp(3rem, 6vw, 4.75rem);
+      padding-top: clamp(2.5rem, 5vw, 3.75rem);
+      border-top: 1px dashed var(--gray2);
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+      gap: clamp(2rem, 5vw, 4rem);
+      align-items: center;
+    }
+
+    /* 4-Card B2B Deliverables Matrix */
+    .matrix-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(1.5rem, 3.2vw, 2.5rem);
+      margin-top: clamp(2.5rem, 5vw, 3.5rem);
+    }
+
+    .matrix-card {
+      background-color: var(--surface);
+      border: 1px solid var(--rule);
+      padding: clamp(1.6rem, 3vw, 2.25rem);
+    }
+
+    .matrix-heading {
+      font-size: 1.14rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--black);
+      margin: 0 0 1rem 0;
+    }
+
+    .matrix-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .matrix-list li {
+      font-size: 0.94rem;
+      line-height: 1.55;
+      color: var(--ink-soft);
+      padding: 0.58rem 0;
+      border-top: 1px solid var(--rule);
+      margin: 0;
+    }
+
+    .matrix-list li:first-child {
+      border-top: none;
+      padding-top: 0;
+    }
+
+    .matrix-list li:last-child {
+      padding-bottom: 0;
+    }
+
+    .matrix-list strong {
+      color: var(--black);
+      font-weight: 600;
+    }
+
+    /* Side-by-Side B2B Service Rows */
+    .editorial-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+      gap: clamp(2rem, 5vw, 4.5rem);
+      align-items: center;
+      padding: clamp(3.5rem, 7vw, 5.5rem) 0;
+      border-top: 1px solid var(--rule);
+    }
+
+    .editorial-row.first-row {
+      margin-top: clamp(2.5rem, 5vw, 3.75rem);
+    }
+
+    .editorial-row.reverse .editorial-text {
+      order: 2;
+    }
+
+    .editorial-row.reverse .editorial-media {
+      order: 1;
+    }
+
+    .row-title {
+      font-size: clamp(1.5rem, 2.5vw, 2.05rem);
+      font-weight: 700;
+      line-height: 1.16;
+      letter-spacing: -0.022em;
+      color: var(--black);
+      margin: 0 0 1rem 0;
+    }
+
+    .row-copy {
+      font-size: 0.99rem;
+      line-height: 1.68;
+      color: var(--ink-soft);
+      margin: 0 0 1.35rem 0;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .tag {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--black);
+      background-color: var(--surface);
+      border: 1px solid var(--rule);
+      padding: 0.32rem 0.7rem;
+    }
+
+    .editorial-figure {
+      margin: 0;
+    }
+
+    .editorial-frame {
+      border: 1px solid var(--rule);
+      background-color: var(--frame-bg);
+      overflow: hidden;
+    }
+
+    .editorial-img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      display: block;
+      object-fit: cover;
+    }
+
+    .editorial-caption {
+      margin-top: 0.65rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.72rem;
+      letter-spacing: 0.03em;
+      color: var(--gray3);
+      line-height: 1.5;
+    }
+
+    /* NJ Scope & Background Band */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(2rem, 5vw, 4.5rem);
+      margin-bottom: clamp(3rem, 6vw, 4.5rem);
+    }
+
+    .col-heading {
+      font-size: 1.3rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--black);
+      margin: 0 0 0.85rem 0;
+    }
+
+    .col-copy {
+      font-size: 0.98rem;
+      line-height: 1.65;
+      color: var(--ink-soft);
+      margin: 0;
+    }
+
+    .col-copy code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86em;
+      color: var(--black);
+      background-color: var(--surface);
+      border: 1px solid var(--rule);
+      padding: 0.1rem 0.35rem;
+    }
+
+    .contact-strip {
+      padding-top: 2.5rem;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .contact-strip-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--black);
+      margin: 0 0 0.25rem 0;
+    }
+
+    .contact-strip-sub {
+      font-size: 0.92rem;
+      color: var(--ink-soft);
+      margin: 0 0 0.4rem 0;
+    }
+
+    .contact-strip-email {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88rem;
+      color: var(--gray3);
+      text-decoration: none;
+    }
+
+    .contact-strip-email:hover {
+      color: var(--accent);
+    }
+
+    /* Standalone Footer */
+    .page-footer {
+      padding: 2rem 0 3.25rem;
+      border-top: 1px dashed var(--gray2);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gray2);
+    }
+
+    .page-footer a {
+      color: var(--gray3);
+      text-decoration: none;
+    }
+
+    .page-footer a:hover {
+      color: var(--accent);
+    }
+
+    @media (max-width: 860px) {
+      .spec-strip,
+      .phases-grid,
+      .blueprint-split,
+      .matrix-grid,
+      .editorial-row,
+      .two-col {
+        grid-template-columns: 1fr;
+      }
+
+      .editorial-row.reverse .editorial-text {
+        order: 1;
+      }
+
+      .editorial-row.reverse .editorial-media {
+        order: 2;
+      }
+
+      .topbar-loc {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <span class="topbar-brand">Ariel Churi &mdash; Residential Systems Partner</span>
+      <div class="topbar-right">
+        <span class="topbar-loc">Northern NJ &amp; NYC Metro</span>
+        <a href="mailto:arielhome@sparklelabs.com" class="topbar-link">Get in touch</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- Left-Aligned B2B Hero -->
+    <section class="hero">
+      <p class="eyebrow">For General Contractors &middot; Architects &middot; AV Integrators</p>
+      <h1 class="hero-title">Pre-drywall network and smart-home engineering &mdash; without the $75K AV dealer.</h1>
+      <p class="hero-subtitle">
+        I partner with boutique residential builders and design-build firms as a dedicated low-voltage and network
+        specialist: clear pre-drywall blueprints, rough-in coordination alongside your licensed NJ electrician, and
+        documented final commissioning so post-move-in tech callbacks never land on your team.
+      </p>
+      <div class="hero-actions">
+        <a href="mailto:arielhome@sparklelabs.com" class="cta-btn">
+          <span>Schedule a 15-minute intro</span>
+        </a>
+        <a href="mailto:arielhome@sparklelabs.com" class="hero-email-plain">arielhome@sparklelabs.com</a>
+      </div>
+
+      <div class="spec-strip">
+        <div>
+          <p class="spec-label">Engagement Model</p>
+          <p class="spec-value">Flat-fee pre-drywall blueprints &amp; commissioning per project, or overflow subcontracting.</p>
+        </div>
+        <div>
+          <p class="spec-label">Trade Boundary</p>
+          <p class="spec-value">Pairs cleanly with your existing licensed NJ electrician. Zero overlap on line voltage or alarms.</p>
+        </div>
+        <div>
+          <p class="spec-label">Coverage</p>
+          <p class="spec-value">Based in Montclair &mdash; serving Essex, Morris, Bergen Counties &amp; NYC Metro.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Construction Phase Workflow -->
+    <section id="workflow" class="band">
+      <p class="section-kicker">Project Integration</p>
+      <h2 class="section-title">How I plug into your renovation schedule.</h2>
+      <p class="section-lead">
+        Built for boutique residential schedules where delays are expensive and homeowners expect rock-solid Wi-Fi,
+        clean architectural finishes, and zero maintenance headaches on move-in day.
+      </p>
+
+      <div class="phases-grid">
+        <div>
+          <div class="phase-num">Phase 01 &middot; Pre-Drywall</div>
+          <h3 class="phase-title">Blueprints &amp; wire schedules</h3>
+          <p class="phase-copy">
+            I mark up architectural drawings with exact Cat6A/fiber drops, ceiling Wi-Fi AP locations, motorized shade
+            power prep, and ventilated equipment closet dimensions before rough-in starts.
+          </p>
+        </div>
+        <div>
+          <div class="phase-num">Phase 02 &middot; Rough-In</div>
+          <h3 class="phase-title">Site walk with your electrician</h3>
+          <p class="phase-copy">
+            Your licensed electrician pulls wire from unambiguous diagrams. I walk the framing with your foreman to
+            verify pathways, line-voltage separation, blocking, and rack airflow before inspection.
+          </p>
+        </div>
+        <div>
+          <div class="phase-num">Phase 03 &middot; Closeout</div>
+          <h3 class="phase-title">Commissioning &amp; client handoff</h3>
+          <p class="phase-copy">
+            I dress the rack, configure network and controls, label every port, and walk the homeowner through the
+            system &mdash; taking post-move-in Wi-Fi and tech support calls completely off your PM&rsquo;s plate.
+          </p>
+        </div>
+      </div>
+
+      <div class="blueprint-split">
+        <div>
+          <p class="section-kicker">The Boutique GC Gap</p>
+          <h3 class="row-title">Right-sized engineering for $250K&ndash;$2M renovations.</h3>
+          <p class="row-copy" style="margin-bottom: 0;">
+            Large CEDIA dealers either blow mid-to-upper renovation budgets with $75K+ proprietary Crestron contracts
+            or decline smaller scopes. Leaving low-voltage unplanned leads to dead Wi-Fi in plaster walls and frustrated
+            callbacks after closing. I fill that exact gap with clean, vendor-independent engineering.
+          </p>
+        </div>
+        <figure class="editorial-figure">
+          <div class="editorial-frame box-shadow">
+            <img src="images/contractors/01-hero-blueprint.jpg"
+              alt="Architectural residential floorplan blueprints, scale ruler, and Cat6A cable sample on a studio drafting table"
+              class="editorial-img" loading="eager" />
+          </div>
+          <figcaption class="editorial-caption">
+            Example pre-drywall deliverable &mdash; drop schedules, AP placement, and structured cable specs ready for rough-in.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- B2B Deliverables Matrix -->
+    <section id="deliverables" class="band">
+      <p class="section-kicker">Deliverables &amp; Scope</p>
+      <h2 class="section-title">What I deliver to your team and your clients.</h2>
+      <p class="section-lead">
+        Engage me for a single pre-drywall drawing set, full commissioning through closeout, or overflow technical
+        capacity during peak schedules.
+      </p>
+
+      <div class="matrix-grid">
+        <div class="matrix-card">
+          <p class="section-kicker">01 &middot; Pre-Drywall Package</p>
+          <h3 class="matrix-heading">Drawings &amp; Rough-In Specs</h3>
+          <ul class="matrix-list">
+            <li><strong>Structured drop schedules:</strong> Labeled Cat6A/fiber home-runs for offices, TVs, and security prep.</li>
+            <li><strong>Ceiling Wi-Fi RF planning:</strong> Flush PoE access point placement engineered for plaster, stone, and additions.</li>
+            <li><strong>Shade &amp; keypad prep:</strong> Pre-wire pathways and blocking for motorized shades and wall controls.</li>
+            <li><strong>Equipment closet specs:</strong> Dedicated ventilation, power receptacle layout, and service clearances.</li>
+          </ul>
+        </div>
+
+        <div class="matrix-card">
+          <p class="section-kicker">02 &middot; Client Infrastructure</p>
+          <h3 class="matrix-heading">Callback-Proof, Zero-Cloud Systems</h3>
+          <ul class="matrix-list">
+            <li><strong>Enterprise-grade residential networking:</strong> UniFi gateways, managed PoE switches, and segmented IoT/guest VLANs.</li>
+            <li><strong>Offline fail-safe controls:</strong> Lutron lighting and local-first automation where wall switches always work if internet drops.</li>
+            <li><strong>Zero SaaS or dealer lock-in:</strong> Open, contractor-grade hardware owned outright by the homeowner.</li>
+            <li><strong>As-built closeout binder:</strong> Labeled patch schedules, topology map, and direct homeowner walkthrough.</li>
+          </ul>
+        </div>
+
+        <div class="matrix-card">
+          <p class="section-kicker">03 &middot; Luxury Closeout Add-On</p>
+          <h3 class="matrix-heading">Turnkey Private Home Cloud &amp; Digital House Manual</h3>
+          <ul class="matrix-list">
+            <li><strong>Searchable Digital House Manual:</strong> Optional local AI pre-loaded with every appliance, boiler, HVAC, and fixture manual from the build.</li>
+            <li><strong>Private household cloud:</strong> Local photo/computer backups, media streaming, and Nextcloud family calendar.</li>
+            <li><strong>Local camera storage:</strong> On-premise NVR/NAS recording architecture with zero monthly cloud fees.</li>
+            <li><strong>High-margin differentiator:</strong> A memorable, privacy-first closeout gift for executive and HNW clients.</li>
+          </ul>
+        </div>
+
+        <div class="matrix-card">
+          <p class="section-kicker">04 &middot; Trade Overflow</p>
+          <h3 class="matrix-heading">For Regional AV &amp; CEDIA Integrators</h3>
+          <ul class="matrix-list">
+            <li><strong>Bench &amp; on-site rack builds:</strong> Cleanly dressed, thermal-managed 12U&ndash;24U residential racks.</li>
+            <li><strong>Network &amp; VLAN engineering:</strong> Complex multi-SSID, PoE, remote VPN, and failover configurations.</li>
+            <li><strong>Commissioning overflow:</strong> Senior technical coverage during tight certificate-of-occupancy deadlines.</li>
+            <li><strong>White-label professionalism:</strong> Clean jobsite habits, clear documentation, and seamless client handoff.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Service Rows -->
+    <section id="services" class="band" style="padding-bottom: 0;">
+      <p class="section-kicker">Field Standards</p>
+      <h2 class="section-title">Built to architectural and trade standards.</h2>
+      <p class="section-lead">
+        Clean framing coordination, quiet architectural closets, and fully labeled racks that make future service
+        effortless.
+      </p>
+
+      <!-- Row 01 -->
+      <div id="pre-drywall" class="editorial-row first-row">
+        <div class="editorial-text">
+          <p class="section-kicker">01 &mdash; Builders &amp; Architects</p>
+          <h3 class="row-title">Pre-drywall planning and rough-in coordination.</h3>
+          <p class="row-copy">
+            Resolve Wi-Fi dead zones, shade power pockets, and equipment closet cooling on paper before framing wraps.
+            Your licensed electrician works from clear, unambiguous drop schedules while I verify low-voltage pathways
+            on site ahead of drywall.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Drop Schedules</span>
+            <span class="tag">Pre-Drywall Site Walk</span>
+            <span class="tag">Pairs With Your Electrician</span>
+          </div>
+        </div>
+        <figure class="editorial-figure editorial-media">
+          <div class="editorial-frame box-shadow">
+            <img src="images/contractors/02-floorplan.jpg"
+              alt="Clean residential pre-drywall framing jobsite with architectural plans and Cat6A pull box"
+              class="editorial-img" loading="lazy" />
+          </div>
+          <figcaption class="editorial-caption">
+            Example rough-in coordination &mdash; verifying low-voltage pathways and drop locations before walls close.
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- Row 02 -->
+      <div id="closet-systems" class="editorial-row reverse">
+        <div class="editorial-text">
+          <p class="section-kicker">02 &mdash; Architectural Finish</p>
+          <h3 class="row-title">Ventilated closets and zero-cloud client infrastructure.</h3>
+          <p class="row-copy">
+            Homeowners never see dangling routers or tangled ISP boxes. Everything lands inside a clean, ventilated
+            recessed cabinet or millwork closet running rock-solid UniFi networking, Lutron controls, and offline
+            fail-safe automation with zero monthly cloud fees.
+          </p>
+          <div class="tag-row">
+            <span class="tag">UniFi &amp; Lutron</span>
+            <span class="tag">Offline Fail-Safe</span>
+            <span class="tag">Ventilated Millwork Specs</span>
+          </div>
+        </div>
+        <figure class="editorial-figure editorial-media">
+          <div class="editorial-frame box-shadow">
+            <img src="images/contractors/03-closet-systems.jpg"
+              alt="Open white architectural utility closet with upper ventilation louvers and spotless structured network panel"
+              class="editorial-img" loading="lazy" />
+          </div>
+          <figcaption class="editorial-caption">
+            Example closeout finish &mdash; ventilated architectural utility cabinet with dressed structured cabling.
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- Row 03 -->
+      <div id="overflow" class="editorial-row">
+        <div class="editorial-text">
+          <p class="section-kicker">03 &mdash; Local AV &amp; Trade Teams</p>
+          <h3 class="row-title">Documented rack builds and commissioning overflow.</h3>
+          <p class="row-copy">
+            Need senior technical hands during a crunch? I handle off-site or on-site rack assembly, clean patch
+            dressing, VLAN/network commissioning, and full port documentation for regional integrators without adding
+            full-time payroll overhead.
+          </p>
+          <div class="tag-row">
+            <span class="tag">12U&ndash;24U Rack Dressing</span>
+            <span class="tag">Network Commissioning</span>
+            <span class="tag">As-Built Documentation</span>
+          </div>
+        </div>
+        <figure class="editorial-figure editorial-media">
+          <div class="editorial-frame box-shadow">
+            <img src="images/contractors/04-rack.jpg"
+              alt="Neatly dressed compact matte-black residential equipment rack with silver switches and uniform patch cables"
+              class="editorial-img" loading="lazy" />
+          </div>
+          <figcaption class="editorial-caption">
+            Example rack craftsmanship &mdash; uniform patch dressing, thermal spacing, and clean horizontal management.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- NJ Trade Scope & Background -->
+    <section id="scope" class="band" style="padding-bottom: clamp(3rem, 6vw, 5rem);">
+      <div class="two-col">
+        <div>
+          <p class="section-kicker">New Jersey Licensing &amp; Trade Scope</p>
+          <h2 class="col-heading">Clean trade boundaries on every jobsite.</h2>
+          <p class="col-copy">
+            I collaborate directly with your licensed NJ electrician for all 120V/240V tie-ins (smart panels,
+            line-voltage relays, motorized shade mains). Structured data cabling is covered under New Jersey&rsquo;s
+            Limited Telecommunications Wiring Exemption (<code>N.J.A.C. 13:31-4.1</code>). Security cameras, burglar
+            alarms, and access control are specified or coordinated with licensed NJ alarm subcontractors &mdash; zero
+            licensing overlap.
+          </p>
+        </div>
+
+        <div>
+          <p class="section-kicker">Direct Principal Accountability</p>
+          <h2 class="col-heading">One local engineer from markup to closeout.</h2>
+          <p class="col-copy">
+            I am Ariel Churi &mdash; 20+ years in hardware and electronics engineering as founder of Sparkle Labs and
+            longtime Parsons faculty, paired with hands-on IT network and residential systems architecture. Based in
+            Montclair, serving boutique builders, architects, and integrators across Northern NJ and the NYC metro.
+          </p>
+        </div>
+      </div>
+
+      <div class="contact-strip">
+        <div>
+          <p class="contact-strip-title">Have a renovation or custom build approaching rough-in?</p>
+          <p class="contact-strip-sub">Happy to grab a 15-minute coffee or review a sample floorplan with zero obligation.</p>
+          <a href="mailto:arielhome@sparklelabs.com" class="contact-strip-email">arielhome@sparklelabs.com</a>
+        </div>
+        <a href="mailto:arielhome@sparklelabs.com" class="cta-btn">
+          <span>Schedule a 15-minute intro</span>
+        </a>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span>Ariel Churi &middot; Montclair, NJ</span>
+      <a href="mailto:arielhome@sparklelabs.com">arielhome@sparklelabs.com</a>
+    </footer>
+  </main>
+</body>
+
+</html>
